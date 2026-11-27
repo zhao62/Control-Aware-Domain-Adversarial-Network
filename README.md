@@ -58,7 +58,7 @@ CA-DANN consists of two core architectural innovations:
 
 ## 🌐 Key Findings & Cross-Disciplinary Relevance
 
-Evaluated across multi-regime variable-speed scenarios against both non-adaptive baselines (**CNN-BiGRU**, **Attention-LSTM**) and standard domain adaptation methods (**binary DANN**, **Deep CORAL**, **DSN**):
+Evaluated across multi-regime variable-speed scenarios and test-time signal degradation experiments:
 
 **Qualitative Takeaways (see full paper for detailed experiments & t-SNE analyses):**
 * **Resilience to Control-Sensor Dropout & Noise:** Because the control branch outputs bounded gating weights in `(0, 1)`, CA-DANN retains strong diagnostic capability even when partial or all control-signal sensors fail during testing, whereas concatenation-based models suffer sharp degradation.
