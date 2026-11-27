@@ -25,8 +25,12 @@
 
 In **Prognostics and Health Management (PHM)** for marine propulsion and dynamically controlled machinery, operating conditions vary continuously across acceleration, deceleration, and mixed maneuvering regimes. Changes in rotational speed induced by maneuvering operations and flow-channel blockages caused by injector clogging produce remarkably similar trends in injection mass flow rates (reduced peak injection quantity and extended tailing), making conventional state-only diagnostic models prone to severe misdiagnosis.
 
-![Fig. 1. Temporal variations under maneuvering operations and injector clogging](fig1.png)
-*Fig. 1. Temporal variations of control signals and state signals under different maneuvering operations and injector clogging degrees.*
+<p align="center">
+  <img src="fig1.png" alt="Fig. 1. Temporal variations under maneuvering operations and injector clogging" width="65%">
+</p>
+<p align="center">
+  <em>Fig. 1. Temporal variations of control signals and state signals under different maneuvering operations and injector clogging degrees. (Adapted from the baseline simulation data and Figure 1 described in <a href="https://zhao62.github.io/Control-Aware-Affine-Network/">Luo et al., 2026</a>.)</em>
+</p>
 
 Unlike conventional approaches that discard control variables or naively concatenate them with state signals—which causes severe performance collapse if a control sensor drops out or degrades—**CA-DANN** introduces a **control–diagnosis collaboration** framework tailored for real-world robustness.
 
