@@ -38,8 +38,12 @@ Unlike conventional approaches that discard control variables or naively concate
 
 ## 🧠 Methodology Overview
 
-![Fig. 3. Framework of control-aware domain adversarial network](fig3.png)
-*Fig. 3. Framework of control-aware domain adversarial network (CA-DANN).*
+<p align="center">
+  <img src="fig3.png" alt="Fig. 3. Framework of control-aware domain adversarial network (CA-DANN)" width="90%">
+</p>
+<p align="center">
+  <em>Fig. 3. Framework of control-aware domain adversarial network (CA-DANN).</em>
+</p>
 
 CA-DANN consists of two core architectural innovations:
 
