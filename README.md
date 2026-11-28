@@ -17,8 +17,6 @@
 
 > *Copyright Notice: This is the Author's Accepted Manuscript (AAM) of an article published in Transactions of the Institute of Measurement and Control (2026), available online: https://doi.org/10.1177/01423312261487500.*
 
-> **Code & Data Availability Statement:** Due to confidentiality constraints on the thermodynamic simulation model and proprietary data, source code and datasets are not publicly hosted here. This page provides the freely accessible Accepted Manuscript and methodological overview for academic reference.
-
 ---
 
 ## 🔍 Research Problem: Control–State Coupling & Sensor Degradation
