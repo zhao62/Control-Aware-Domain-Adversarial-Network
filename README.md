@@ -34,7 +34,7 @@ Unlike conventional approaches that discard control variables or naively concate
 
 ---
 
-## 🧠 Methodology Overview
+## ⚙️ Methodology Overview
 
 <p align="center">
   <img src="fig3.png" alt="Fig. 3. Framework of control-aware domain adversarial network (CA-DANN)" width="90%">
