@@ -96,7 +96,7 @@ If you find this work helpful for your research, please consider citing:
 
 ## 📬 Contact
 
-For academic inquiries or full-text PDF requests for personal, non-commercial academic use, please feel free to contact the corresponding author: **Minghang Zhao** (`zhaomh@hit.edu.cn`). I am always happy to share a personal copy.
+For academic inquiries or full-text PDF requests for personal, non-commercial academic use, please feel free to contact the corresponding author: Minghang Zhao (`zhaomh@hit.edu.cn`). I am always happy to share a personal copy.
 
 ---
 
