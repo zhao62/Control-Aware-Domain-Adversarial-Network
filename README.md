@@ -7,6 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Accepted_Manuscript-brightgreen)](https://zhao62.github.io/Control-Aware-Domain-Adversarial-Network/Control-Aware-Domain-Adversarial-Network-Lin-2026.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Control-Aware-Domain-Adversarial-Network/)
 [![Journal](https://img.shields.io/badge/Trans._Inst._Meas._Control-2026-orange)](https://doi.org/10.1177/01423312261487500)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
